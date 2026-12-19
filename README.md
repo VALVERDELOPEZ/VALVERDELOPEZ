@@ -1,16 +1,14 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,2:203a43,3:2c5364&height=180&section=header&text=Jos%C3%A9%20Fernando%20Valverde%20L%C3%B3pez&fontSize=30&fontColor=ffffff&animation=fadeIn&fontAlignY=35)
+![Header](https://capsule-render.vercel.app/api?type=rect&color=000000&height=180&text=Jos%C3%A9%20Fernando%20Valverde%20L%C3%B3pez&fontSize=30&fontColor=00FF00&animation=fadeIn&fontAlignY=35)
 
 <p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Estudiante+de+Ingenier%C3%ADa+Inform%C3%A1tica;Enfoque+en+ciberseguridad;Linux+%C2%B7+Python+%C2%B7+Git" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FF00&background=000000&center=true&vCenter=true&width=500&lines=Estudiante+de+Ingenier%C3%ADa+Inform%C3%A1tica;Enfoque+en+ciberseguridad;Linux+%C2%B7+Python+%C2%B7+Git" alt="Typing SVG" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/UNIR-3.%C2%BA%20Ingenier%C3%ADa%20Inform%C3%A1tica-58A6FF?style=flat-square&logo=graduation-cap&logoColor=white" alt="UNIR" />
-  <img src="https://img.shields.io/badge/Enfoque-Ciberseguridad-7C3AED?style=flat-square&logo=shield&logoColor=white" alt="Ciberseguridad" />
-  <img src="https://img.shields.io/badge/Buscando-Pr%C3%A1cticas-22C55E?style=flat-square&logo=briefcase&logoColor=white" alt="Prácticas" />
+  <img src="https://img.shields.io/badge/UNIR-3.%C2%BA%20Ingenier%C3%ADa%20Inform%C3%A1tica-000000?style=flat-square&logo=graduation-cap&logoColor=00FF00&labelColor=000000&color=000000" alt="UNIR" />
+  <img src="https://img.shields.io/badge/Enfoque-Ciberseguridad-000000?style=flat-square&logo=shield&logoColor=00FF00&labelColor=000000&color=000000" alt="Ciberseguridad" />
+  <img src="https://img.shields.io/badge/Buscando-Pr%C3%A1cticas-000000?style=flat-square&logo=briefcase&logoColor=00FF00&labelColor=000000&color=000000" alt="Prácticas" />
 </p>
-
----
 
 ```bash
 $ whoami
@@ -23,15 +21,14 @@ $ cat buscando.txt
 > Prácticas en ciberseguridad y cumplimiento de IA
 ```
 
----
+```bash
+$ cat aprendiendo.txt
+> Seguridad en sistemas de información
+> Linux y automatización
+> Python
+```
 
-### 🌱 Aprendiendo ahora
-
-- **Seguridad en sistemas de información**
-- **Linux y automatización**
-- **Python**
-
-### 🛠️ Herramientas
+### $ tools --list
 
 <p align="center">
   <a href="https://skillicons.dev">
@@ -40,23 +37,16 @@ $ cat buscando.txt
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=00FF00&labelColor=000000&color=000000" alt="Linux" />
+  <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=00FF00&labelColor=000000&color=000000" alt="Python" />
+  <img src="https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=00FF00&labelColor=000000&color=000000" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=00FF00&labelColor=000000&color=000000" alt="GitHub" />
 </p>
 
----
+```bash
+$ cat contacto.txt
+> josevalverdelopez2040@gmail.com
+> github.com/VALVERDELOPEZ
+```
 
-### 📫 Contacto
-
-<p align="center">
-  <a href="mailto:josevalverdelopez2040@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/VALVERDELOPEZ">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,2:203a43,3:2c5364&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=rect&color=000000&height=120&text=jose%40linux%3A~%24&fontSize=20&fontColor=00FF00)
